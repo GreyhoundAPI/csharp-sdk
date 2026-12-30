@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <PackageId>GreyhoundApi</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Greyhound API</Authors>
+    <Description>Official C# client for the GreyhoundAPI: greyhound racing results, racecards, sectional times, dogs, trainers, tracks, breeding and weather for Great Britain, Ireland and Australia.</Description>
+    <PackageTags>greyhound greyhound-racing greyhound-data racecards race-results sectionals form sports-data sports-api sdk</PackageTags>
+    <PackageProjectUrl>https://greyhoundapi.com</PackageProjectUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryUrl>https://github.com/GreyhoundAPI/csharp-sdk</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+    <InternalsVisibleTo Include="GreyhoundApi.Tests" />
+  </ItemGroup>
+
+</Project>
